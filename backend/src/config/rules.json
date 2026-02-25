@@ -1,0 +1,15 @@
+{
+  "categories": {
+    "Billing": ["invoice", "charge", "refund", "receipt", "payment", "card", "subscription", "billed"],
+    "Technical": ["bug", "error", "crash", "broken", "glitch", "load", "timeout", "fail", "slow", "not working"],
+    "Account": ["login", "password", "email", "reset", "profile", "delete account", "locked", "access"],
+    "Feature Request": ["add", "feature", "wish", "idea", "support for", "integrate", "suggestion"]
+  },
+  "urgencySignals": ["urgent", "asap", "down", "immediately", "emergency", "critical", "blocker"],
+  "customSecurityRule": {
+    "keywords": ["security", "hack", "breach"],
+    "forceCategory": "Account",
+    "forcePriority": "P0",
+    "addSignal": "Security Risk"
+  }
+}
